@@ -1,0 +1,17 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[workspace]
+resolver = "2"
+members = ["engine"]
+
+[workspace.package]
+edition = "2021"
+version = "0.2.0"
+authors = ["Xalzeroph"]
+license = "Apache-2.0"
+description = "Industrial maker-first quantitative execution platform for Binance equity perpetual anchor strategies."
+repository = "https://github.com/Xalzeroph/AnchorBell"
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3

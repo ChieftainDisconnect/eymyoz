@@ -1,0 +1,40 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#05070d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/styles.css">
+<script>document.documentElement.dataset.theme=localStorage.getItem('anchorbell-theme')||'dark'</script>
+<title>AnchorBell</title>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><span class="brand-mark">A</span><span><b>AnchorBell</b><small>交易观测 / Trading Observatory</small></span></div>
+  <nav id="nav">
+    <button class="nav-item active" data-page="dashboard"><span>⌂</span>总览 / Dashboard</button>
+    <button class="nav-item" data-page="runs"><span>▦</span>运行分析 / Runs</button>
+    <button class="nav-item" data-page="markets"><span>◉</span>标的观察 / Markets</button>
+    <button class="nav-item" data-page="runtimes"><span>◌</span>运行实例 / Runtimes</button>
+    <button class="nav-item" data-page="checks"><span>✓</span>安全检查 / Safety</button>
+    <button class="nav-item" data-page="raw"><span>{ }</span>原始数据 / Raw Data</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="live-dot"></div><span id="connection">连接中 / Connecting</span><button id="new-session" class="quiet">新建会话 / New Session</button></div>
+</aside>
+<main class="content">
+  <header class="topbar">
+    <div class="topbar-left"><button id="menu" class="icon-button mobile-only">☰</button><div><div class="eyebrow">ANCHORBELL / CONTROL CENTER</div><h1 id="page-title">系统总览 / Dashboard</h1><p id="page-subtitle">实时观察市场、策略与风险状态 / Live market, strategy & risk view</p></div></div>
+    <div class="topbar-actions"><span class="session-chip"><i></i><span id="session-label">会话</span></span><button id="theme" class="icon-button" aria-label="切换主题 / Toggle theme">☼</button><button id="refresh" class="primary-button">刷新 / Refresh</button></div>
+  </header>
+  <div id="notice" class="notice" hidden></div>
+  <section id="view"></section>
+</main>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
